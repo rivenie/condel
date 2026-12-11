@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 30 570 650">
+<defs><mask id="m2" maskUnits="userSpaceOnUse" x="0" y="0" width="700" height="720">
+<rect x="0" y="0" width="700" height="720" fill="#fff"/>
+<polygon points="204,360 297,360 140,668 45,668" fill="#000" stroke="#000" stroke-width="30" stroke-linejoin="bevel"/></mask></defs>
+<path d="M516.4,212.6 A215,215 0 1 0 500.3,417.1" fill="none" stroke="#ffffff" stroke-width="86" mask="url(#m2)"/>
+<polygon points="318,140 412,385 345,385 318,318 140,668 45,668" fill="#ffffff"/>
+<polygon points="412,590 497,590 538,664 453,664" fill="#e2141f"/>
+</svg>
